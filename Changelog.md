@@ -14,4 +14,17 @@ V1.4
 - Removed (Collapsed) the current status text
 ```
 
+V1.5
+```
+- Added dynamic configuration (Protection if both hosts get taken down / enoughs or mine)
+- Edited the support button -> Now it leads to the new manual injection (You can inject any dll into any process)
+
+- Configuration and necessary background checks moved to a new host
+
+#BUGFIXES
+- Fixed the announcement not openable bug
+- Fixed a bug where no signature check could be done
+- Fixed the button floating on the lower left edge bug
+```
+
 FUTURE UPDATES WILL FIRST REACH THE USER ON GITHUB! SO STAY UPDATED HERE
