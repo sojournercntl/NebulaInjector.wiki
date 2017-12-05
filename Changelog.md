@@ -1,3 +1,4 @@
+Please keep in mind, only the newest version 1.6 upwards will be supported in the future. You can download the newest version of NebulaInjector from the [download-page](https://github.com/sojournercntl/NebulaInjector/releases).
 
 V1.6.0.0
 ```
