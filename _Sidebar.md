@@ -6,5 +6,5 @@ NebulaInjector is a dll injection software intended for use with enoughs.dll.
 
 For more information contact Sojournercntl on Discord or Steam.
 
-[![Donate](https://img.shields.io/badge/Donate-Pay$Pal-green.svg?style=for-the-badge)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3HGSEC73JKEGS)
-[![Donate](https://img.shields.io/badge/Discord-NEBULA-blue.svg?style=for-the-badge)](https://discord.gg/y3NygxQ)
+[![Donate](https://img.shields.io/badge/DONATE-PayPal-green.svg?style=for-the-badge)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3HGSEC73JKEGS)
+[![Donate](https://img.shields.io/badge/DISCORD-NEBULA-blue.svg?style=for-the-badge)](https://discord.gg/y3NygxQ)
