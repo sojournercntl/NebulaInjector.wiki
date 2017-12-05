@@ -45,24 +45,16 @@ V1.4.0.0
 ```
 
 V1.3.0.5
-```
-- Update
-```
+`UNSUPPORTED`
 
 V1.3.0.0
-```
-- Update
-```
+`UNSUPPORTED`
 
 V1.2.0.0
-```
-- Update
-```
+`UNSUPPORTED`
 
 V1.0.0.0
-```
-- Update
-```
+`UNSUPPORTED`
 
 V1.0.0.0 - V1.3.0.5
 `NOT SUPPORTED ANYMORE`
