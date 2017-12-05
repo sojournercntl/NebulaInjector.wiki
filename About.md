@@ -11,6 +11,7 @@ NebulaInjector was supported by some great people. Without their dedication the 
 Support our project by donating and receiving premium support. You will not receive personal support if you are not registered as donator.
 
 ##### Donators
+* @Wica
 * @IceModz
 * @Gopnik
 
