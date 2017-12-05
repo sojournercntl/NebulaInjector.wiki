@@ -1,3 +1,5 @@
+[![DOWNLOAD](http://b.repl.ca/v1/ACTUAL_VERSION-1.6.0.0-grey.png)](https://github.com/sojournercntl/NebulaInjector/releases)
+
 Please keep in mind, only the newest version 1.6 upwards will be supported in the future. You can download the newest version of NebulaInjector from the [download-page](https://github.com/sojournercntl/NebulaInjector/releases).
 
 V1.6.0.0
