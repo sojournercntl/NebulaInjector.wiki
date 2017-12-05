@@ -1,11 +1,12 @@
 V1.0.0.0 - V1.3.0.5
 `CHANGELOG WILL FOLLOW SOON`
 
-V1.4
+V1.4.0.0
 ```
 - Slightly redesigned the userinterface
 - Added a contributors section in the about page
-- Reworked the startup routines so new users dont have to ask for support because they dont know how to start the injector
+- Reworked the startup routines so new users dont have to ask for support 
+  because they dont know how to start the injector
 - Added mechanics to verify process and check the file. (SAFETY MECHANICS)
 - Changed the Log-Button to unrounded
 
@@ -14,10 +15,12 @@ V1.4
 - Removed (Collapsed) the current status text
 ```
 
-V1.5
+V1.5.0.0
 ```
-- Added dynamic configuration (Protection if both hosts get taken down / enoughs or mine)
-- Edited the support button -> Now it leads to the new manual injection (You can inject any dll into any process)
+- Added dynamic configuration 
+  (Protection if both hosts get taken down / enoughs or mine)
+- Edited the support button -> Now it leads to the new manual 
+  injection (You can inject any dll into any process)
 
 - Configuration and necessary background checks moved to a new host
 
@@ -27,4 +30,18 @@ V1.5
 - Fixed the button floating on the lower left edge bug
 ```
 
+V1.6.0.0
+```
+- Improved the background service to verify the file signature
+- Reworked the starting procedures
+- Updated the new dynamic-configuration
+- Added new default file handling locations
+  (NebulaInjector in C:\programs\)
+
+- FIXED the menu not injecting and not opening bug
+- FIXED a common bug where the process was not shown as started
+- FIXED randomly occuring disconnects while the user 
+  tried to receive the file signature (Server side)
+- FIXED some security procedures
+```
 FUTURE UPDATES WILL FIRST REACH THE USER ON GITHUB! SO STAY UPDATED HERE
