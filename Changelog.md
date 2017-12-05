@@ -1,4 +1,4 @@
-[![DOWNLOAD](http://b.repl.ca/v1/ACTUAL_VERSION-1.6.0.0-grey.png)](https://github.com/sojournercntl/NebulaInjector/releases)[![Discord](http://b.repl.ca/v1/DISCORD-NebulaInjector-lightgrey.png)](https://discord.gg/y3NygxQ)
+[![DOWNLOAD](http://b.repl.ca/v1/ACTUAL_VERSION-1.6.0.0-grey.png)](https://github.com/sojournercntl/NebulaInjector/releases) [![Discord](http://b.repl.ca/v1/DISCORD-NebulaInjector-lightgrey.png)](https://discord.gg/y3NygxQ)
 
 Please keep in mind, only the newest version 1.6 upwards will be supported in the future. You can download the newest version of NebulaInjector from the [download-page](https://github.com/sojournercntl/NebulaInjector/releases).
 
