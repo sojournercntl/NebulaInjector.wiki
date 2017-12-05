@@ -43,8 +43,28 @@ V1.4.0.0
 - Removed (Collapsed) the current status text
 ```
 
+V1.3.0.5
+```
+- Update
+```
+
+V1.3.0.0
+```
+- Update
+```
+
+V1.2.0.0
+```
+- Update
+```
+
+V1.0.0.0
+```
+- Update
+```
+
 V1.0.0.0 - V1.3.0.5
-`CHANGELOG WILL FOLLOW SOON`
+`NOT SUPPORTED ANYMORE`
 
 
 FUTURE UPDATES WILL FIRST REACH THE USER ON GITHUB! SO STAY UPDATED HERE
