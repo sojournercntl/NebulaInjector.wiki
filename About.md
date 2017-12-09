@@ -14,5 +14,7 @@ Support our project by donating and receiving premium support. You will not rece
 * @Wica
 * @IceModz
 * @Gopnik
+* @KevinVE
+
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-orange.svg?style=for-the-badge)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3HGSEC73JKEGS) 
