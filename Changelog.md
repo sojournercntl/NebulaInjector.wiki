@@ -1,6 +1,26 @@
-[![DOWNLOAD](http://b.repl.ca/v1/ACTUAL_VERSION-1.6.0.0-grey.png)](https://github.com/sojournercntl/NebulaInjector/releases) [![Discord](http://b.repl.ca/v1/DISCORD-NebulaInjector-lightgrey.png)](https://discord.gg/y3NygxQ)
+[![DOWNLOAD](http://b.repl.ca/v1/ACTUAL_VERSION-1.8.0.0-grey.png)](https://github.com/sojournercntl/NebulaInjector/releases) [![Discord](http://b.repl.ca/v1/DISCORD-NebulaInjector-lightgrey.png)](https://discord.gg/y3NygxQ)
 
-Please keep in mind, only the newest version 1.6 upwards will be supported in the future. You can download the newest version of NebulaInjector from the [download-page](https://github.com/sojournercntl/NebulaInjector/releases).
+Please keep in mind, only the newest version 1.8 upwards will be supported in the future. You can download the newest version of NebulaInjector from the [download-page](https://github.com/sojournercntl/NebulaInjector/releases).
+
+V1.8.0.0
+```
+- Improving the overall software quality and resource handling algorithms
+- Added an starup indicator (animation) to show the current stage of the startup
+- Reworked the automatic updater to release used resources just in time
+- Injector now also recognizes the injection process even when it is started after 
+  the process. This check is performed every second.
+```
+
+
+V1.7.0.0
+```
+- Added the functionality to automatically download an upadte and execute.
+- Implemented an basic version of an resource unlocker. Also providing
+  masive performance improvements while checking the environment integrity.
+
+- FIXED an issue when trying to move an locked file
+```
+
 
 V1.6.0.0
 ```
