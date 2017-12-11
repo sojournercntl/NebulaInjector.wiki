@@ -2,6 +2,15 @@
 
 Please keep in mind, only the newest version 1.8 upwards will be supported in the future. You can download the newest version of NebulaInjector from the [download-page](https://github.com/sojournercntl/NebulaInjector/releases).
 
+V1.9.0.0
+```
+- Added features to provide the users safety within the new update on GTA
+- Added a new background for the injector
+- Reworked the killswitch
+
+- Configuration fixes
+```
+
 V1.8.0.0
 ```
 - Improving the overall software quality and resource handling algorithms
